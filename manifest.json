@@ -1,0 +1,10 @@
+{
+    "description": "just a basic pomodoro timer",
+    "manifest_version": "3",
+    "name": "tomatotimer",
+    "version":"0.1.0",
+    "homepage_url": "",
+    "icons": {
+        "48": "icons/tomato.png"
+    }
+}
